@@ -201,7 +201,11 @@ window.ATLAS = [
         "title": "Todo muere",
         "description": "La última entrega de la trilogía lleva al límite los vínculos y decisiones de sus protagonistas.",
         "cover": "todo-3.webp",
-        "disponible": false
+        "disponible": true,
+        "indice": true,
+        "progressKey": "atlas-reading-todo-3",
+        "totalChapters": 98,
+        "defaultProgress": 0
       }
     ]
   }
