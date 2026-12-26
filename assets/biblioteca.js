@@ -9,7 +9,7 @@ const e=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt
 const norm=v=>String(v??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\s+/g,' ').trim();
 const pkey=(s,b)=>s.id+'/'+b.id, url=(s,b)=>base+s.id+'/'+(b?b.id+'/':'');
 const books=catalog.flatMap(s=>s.books.map(b=>({s,b,d:index[pkey(s,b)]})));
-const types={Personajes:'Personajes',Criaturas:'Criaturas','Facciones':'Facciones','Facciones y política':'Facciones','Países y territorios':'Lugares','Lugares y provincias':'Lugares',Lugares:'Lugares','Mecánicas':'Mecánicas','Habilidades y magia':'Poderes y magia','Dioses y chamanismo':'Poderes y magia',Objetos:'Objetos','Historia y cronología':'Historia y cronología',Misterios:'Misterios'};
+const types={Personajes:'Personajes',Criaturas:'Criaturas','Facciones':'Facciones','Facciones y política':'Facciones','Países y territorios':'Lugares','Lugares y provincias':'Lugares',Lugares:'Lugares','Mecánicas':'Mecánicas','Habilidades y magia':'Poderes y magia','Dioses y chamanismo':'Poderes y magia',Objetos:'Objetos','Historia y cronología':'Historia y cronología',Misterios:'Misterios','Instituciones y grupos':'Instituciones y grupos','Conceptos y conflictos':'Conceptos y conflictos'};
 const cover=(s,b)=>b.cover?'<img class="cover" src="'+base+'assets/covers/'+e(b.cover)+'" alt="Portada de '+e(b.title)+'" loading="lazy">':'<div class="cover provisional '+e(s.theme)+'"><span class="art">'+e(s.symbol)+'</span><span class="title">'+e(b.title)+'</span></div>';
 const status=b=>b.disponible?'Guía disponible':b.indice?'Índice disponible':b.publication||'Guía pendiente';
 function saved(d){if(!d)return null;try{const raw=localStorage.getItem(d.key);if(raw===null||raw.trim()===''||!Number.isFinite(Number(raw)))return null;return Math.min(d.max,Math.max(0,Math.floor(Number(raw))));}catch{return null}}
@@ -25,7 +25,7 @@ $('hero-covers').innerHTML=(sagaMode?(currentSaga?.books||[]).slice(0,3).map(b=>
 $('library-count').textContent=(sagaMode?'':catalog.length+' sagas · ')+books.filter(x=>x.b.disponible).length+' enciclopedias';
 $('index-count').textContent=books.some(x=>x.d)?books.reduce((n,x)=>n+(x.d?.entries.length||0),0).toLocaleString('es-ES')+' fichas indexadas':'Índice de contenidos no cargado';
 $('scope').insertAdjacentHTML('beforeend',(sagaMode?(currentSaga?.books||[]).map(b=>'<option value="'+e(b.id)+'">Libro '+b.n+' · '+e(b.title)+'</option>'):catalog.map(s=>'<option value="'+e(s.id)+'">'+e(s.title)+'</option>')).join(''));
-['Sagas y libros','Personajes','Criaturas','Lugares','Facciones','Poderes y magia','Mecánicas','Objetos','Historia y cronología','Misterios','Relaciones','Ilustraciones y mapas'].forEach(t=>$('kind').insertAdjacentHTML('beforeend','<option>'+e(t)+'</option>'));
+['Sagas y libros','Personajes','Criaturas','Lugares','Facciones','Poderes y magia','Mecánicas','Objetos','Historia y cronología','Misterios','Instituciones y grupos','Conceptos y conflictos','Relaciones','Ilustraciones y mapas'].forEach(t=>$('kind').insertAdjacentHTML('beforeend','<option>'+e(t)+'</option>'));
 renderSagas();
 document.addEventListener('change',ev=>{const el=ev.target;if(!el.dataset.progress)return;const d=index[el.dataset.progress];const previous=progress(d);if(el.value===''){transient.set(d.key,null);try{localStorage.removeItem(d.key)}catch{}}else{const n=Number(el.value);transient.set(d.key,n);try{localStorage.setItem(d.key,String(n))}catch{}} if(progress(d)!==previous)renderSearch(true)});
 let shown=24, currentRows=[];

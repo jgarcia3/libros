@@ -161,5 +161,44 @@ window.ATLAS = [
         "totalChapters": 36
       }
     ]
+  },
+  {
+    "id": "todo-arde",
+    "title": "Todo arde",
+    "author": "Juan Gómez-Jurado",
+    "genre": "Thriller · Suspense",
+    "theme": "todo",
+    "symbol": "◆",
+    "description": "Tres mujeres cuyas vidas se cruzan en una trama de injusticia, poder y amistad en el universo de Reina Roja.",
+    "books": [
+      {
+        "n": 1,
+        "id": "todo-arde",
+        "title": "Todo arde",
+        "description": "Una mujer que ha perdido su antigua vida se une a dos compañeras inesperadas para enfrentarse a una poderosa injusticia.",
+        "cover": "todo-1.webp",
+        "disponible": true,
+        "indice": true,
+        "progressKey": "atlas-reading-todo-1",
+        "totalChapters": 93,
+        "defaultProgress": 0
+      },
+      {
+        "n": 2,
+        "id": "todo-vuelve",
+        "title": "Todo vuelve",
+        "description": "Aura, Mari Paz y Sere se enfrentan a nuevos desafíos tras los acontecimientos del primer volumen.",
+        "cover": "todo-2.webp",
+        "disponible": false
+      },
+      {
+        "n": 3,
+        "id": "todo-muere",
+        "title": "Todo muere",
+        "description": "La última entrega de la trilogía lleva al límite los vínculos y decisiones de sus protagonistas.",
+        "cover": "todo-3.webp",
+        "disponible": false
+      }
+    ]
   }
 ];
