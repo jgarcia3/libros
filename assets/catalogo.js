@@ -51,7 +51,8 @@ window.ATLAS = [
         "title": "La mascarada del carnicero",
         "cover": "carl-5.webp",
         "description": "Quinta entrega de la saga. Las pruebas, el humor negro y las alianzas elevan la tensión del recorrido.",
-        "indice": true
+        "indice": true,
+        "disponible": true
       },
       {
         "n": 6,
@@ -59,7 +60,8 @@ window.ATLAS = [
         "title": "El ojo de la novia frenopática",
         "cover": "carl-6.webp",
         "description": "La sexta entrega amplía la aventura y los desafíos de la mazmorra, sin dejar atrás su particular sentido del humor.",
-        "indice": true
+        "indice": true,
+        "disponible": true
       },
       {
         "n": 7,
