@@ -1,3 +1,13 @@
+/* Cloudflare Web Analytics: home e índices de saga */
+(function () {
+  if (location.hostname !== 'libros.javiergarias.es') return;
+  if (document.querySelector('script[data-cf-beacon]')) return;
+  const beacon = document.createElement('script');
+  beacon.type = 'module';
+  beacon.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+  beacon.setAttribute('data-cf-beacon', JSON.stringify({token: 'cd509569ade048819c962c9a5fadfa5c'}));
+  document.head.appendChild(beacon);
+})();
 
 document.addEventListener('DOMContentLoaded',()=>{
 'use strict';
