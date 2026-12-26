@@ -87,7 +87,8 @@ window.ATLAS = [
         "title": "El imperio del vampiro",
         "description": "Un guerrero de una orden sagrada relata su vida y la lucha de la humanidad frente a un imperio de criaturas nocturnas.",
         "cover": "vampiro-1.webp",
-        "indice": true
+        "indice": true,
+        "disponible": true
       },
       {
         "n": 2,
