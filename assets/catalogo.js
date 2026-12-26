@@ -154,7 +154,11 @@ window.ATLAS = [
         "title": "El dios en llamas",
         "description": "Tercer volumen y desenlace de la trilogía, centrado en el destino de Nikan y el poder de sus protagonistas.",
         "cover": "amapola-3.webp",
-        "indice": true
+        "indice": true,
+        "disponible": true,
+        "progressKey": "atlas-reading-amapola-3",
+        "defaultProgress": 0,
+        "totalChapters": 36
       }
     ]
   }
