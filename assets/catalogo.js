@@ -96,7 +96,11 @@ window.ATLAS = [
         "title": "El imperio de los condenados",
         "description": "La historia de Gabriel de León continúa en una nueva etapa de su enfrentamiento con las fuerzas de la noche.",
         "cover": "vampiro-2.webp",
-        "indice": true
+        "indice": true,
+        "disponible": true,
+        "progressKey": "atlas-reading-vampiro-2",
+        "defaultProgress": 0,
+        "totalChapters": 70
       },
       {
         "n": 3,
@@ -104,7 +108,11 @@ window.ATLAS = [
         "title": "El imperio del amanecer",
         "description": "Tercer tomo y cierre de la trilogía. El conflicto entre la humanidad y el imperio vampírico alcanza su desenlace.",
         "cover": "vampiro-3.webp",
-        "indice": true
+        "indice": true,
+        "disponible": true,
+        "progressKey": "atlas-reading-vampiro-3",
+        "defaultProgress": 0,
+        "totalChapters": 83
       }
     ]
   },
