@@ -189,7 +189,11 @@ window.ATLAS = [
         "title": "Todo vuelve",
         "description": "Aura, Mari Paz y Sere se enfrentan a nuevos desafíos tras los acontecimientos del primer volumen.",
         "cover": "todo-2.webp",
-        "disponible": false
+        "disponible": true,
+        "indice": true,
+        "progressKey": "atlas-reading-todo-2",
+        "totalChapters": 88,
+        "defaultProgress": 0
       },
       {
         "n": 3,
