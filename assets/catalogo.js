@@ -142,7 +142,11 @@ window.ATLAS = [
         "title": "La república del dragón",
         "description": "Segunda entrega de la trilogía: las disputas políticas y militares cobran protagonismo en el mundo de Nikan.",
         "cover": "amapola-2.webp",
-        "indice": true
+        "indice": true,
+        "disponible": true,
+        "progressKey": "atlas-reading-amapola-2",
+        "defaultProgress": 0,
+        "totalChapters": 38
       },
       {
         "n": 3,
