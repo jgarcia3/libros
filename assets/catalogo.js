@@ -15,6 +15,7 @@ window.ATLAS = [
         "title": "Carl el Mazmorrero",
         "description": "Carl y Dónut se ven obligados a participar en una competición intergaláctica donde cada nivel es un peligro nuevo.",
         "cover": "carl-1.webp",
+        "disponible": true,
         "indice": true
       },
       {
@@ -23,7 +24,8 @@ window.ATLAS = [
         "title": "El juicio final de Carl",
         "cover": "carl-2.webp",
         "description": "La aventura continúa con una mazmorra cada vez más exigente, audiencia galáctica y nuevas pruebas.",
-        "indice": true
+        "indice": true,
+        "disponible": true
       },
       {
         "n": 3,
@@ -31,7 +33,8 @@ window.ATLAS = [
         "title": "El libro de cocina del anarquista de la mazmorra",
         "cover": "carl-3.webp",
         "description": "El tercer volumen de la aventura de Carl y Dónut, donde sobrevivir exige comprender las reglas del espectáculo.",
-        "indice": true
+        "indice": true,
+        "disponible": true
       },
       {
         "n": 4,
@@ -39,7 +42,8 @@ window.ATLAS = [
         "title": "El portal de los dioses ferales",
         "cover": "carl-4.webp",
         "description": "Una nueva etapa del juego pone a prueba la cooperación, la estrategia y la capacidad de improvisación.",
-        "indice": true
+        "indice": true,
+        "disponible": true
       },
       {
         "n": 5,
